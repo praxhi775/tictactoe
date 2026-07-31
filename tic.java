@@ -11,6 +11,7 @@ public class tic {
         System.out.println("1. Start Game");
         System.out.println("2. Reset Game");
         System.out.println("3. Exit Game");
+        System.out.println("** Press 0 to exit.\n** Press -1 to restart.");
         System.out.println("Enter your choice:");
         int choice=sc.nextInt();
         sc.nextLine();
